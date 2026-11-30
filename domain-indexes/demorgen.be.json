@@ -2,11 +2,11 @@
   "domain": "demorgen.be",
   "snapshots": [
     {
-      "id": "demorgen.be/2026-11-30/19-00",
-      "timestamp": "2026-11-30T19:00:55+0100",
+      "id": "demorgen.be/2026-11-30/19-31",
+      "timestamp": "2026-11-30T19:31:02+0100",
       "date": "2026-11-30",
-      "hour": "19-00",
-      "path": "/snapshots/demorgen.be/2026-11-30/19-00/"
+      "hour": "19-31",
+      "path": "/snapshots/demorgen.be/2026-11-30/19-31/"
     }
   ]
 }
