@@ -2,11 +2,11 @@
   "domain": "volkskrant.nl",
   "snapshots": [
     {
-      "id": "volkskrant.nl/2026-11-30/10-31",
-      "timestamp": "2026-11-30T10:31:02+0100",
+      "id": "volkskrant.nl/2026-11-30/11-01",
+      "timestamp": "2026-11-30T11:01:20+0100",
       "date": "2026-11-30",
-      "hour": "10-31",
-      "path": "/snapshots/volkskrant.nl/2026-11-30/10-31/"
+      "hour": "11-01",
+      "path": "/snapshots/volkskrant.nl/2026-11-30/11-01/"
     }
   ]
 }
