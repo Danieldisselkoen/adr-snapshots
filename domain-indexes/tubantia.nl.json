@@ -2,11 +2,11 @@
   "domain": "tubantia.nl",
   "snapshots": [
     {
-      "id": "tubantia.nl/2026-11-30/14-31",
-      "timestamp": "2026-11-30T14:31:05+0100",
+      "id": "tubantia.nl/2026-11-30/15-00",
+      "timestamp": "2026-11-30T15:00:54+0100",
       "date": "2026-11-30",
-      "hour": "14-31",
-      "path": "/snapshots/tubantia.nl/2026-11-30/14-31/"
+      "hour": "15-00",
+      "path": "/snapshots/tubantia.nl/2026-11-30/15-00/"
     }
   ]
 }
