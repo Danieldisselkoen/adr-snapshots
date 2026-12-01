@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "snapshots": [
+    {
+      "time": "05-01",
+      "timestamp": "2026-12-01T05:01:03+0100",
+      "displayTime": "05:01",
+      "domains": [
+        "ad.nl",
+        "pzc.nl",
+        "ed.nl",
+        "bd.nl",
+        "destentor.nl",
+        "gelderlander.nl",
+        "tubantia.nl",
+        "bndestem.nl"
+      ]
+    }
+  ]
+}
