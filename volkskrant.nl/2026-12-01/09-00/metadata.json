@@ -1,0 +1,16 @@
+{
+  "id": "volkskrant.nl/2026-12-01/09-00",
+  "domain": "volkskrant.nl",
+  "url": "https://www.volkskrant.nl",
+  "timestamp": "2026-12-01T09:00:57+0100",
+  "date": "2026-12-01",
+  "hour": "09-00",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 147304,
+    "html": 333306
+  }
+}
