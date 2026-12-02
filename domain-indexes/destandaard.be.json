@@ -2,11 +2,11 @@
   "domain": "destandaard.be",
   "snapshots": [
     {
-      "id": "destandaard.be/2026-12-02/16-02",
-      "timestamp": "2026-12-02T16:02:12+0100",
+      "id": "destandaard.be/2026-12-02/16-36",
+      "timestamp": "2026-12-02T16:36:48+0100",
       "date": "2026-12-02",
-      "hour": "16-02",
-      "path": "/snapshots/destandaard.be/2026-12-02/16-02/"
+      "hour": "16-36",
+      "path": "/snapshots/destandaard.be/2026-12-02/16-36/"
     }
   ]
 }
