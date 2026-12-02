@@ -2,11 +2,11 @@
   "domain": "trouw.nl",
   "snapshots": [
     {
-      "id": "trouw.nl/2026-12-02/23-01",
-      "timestamp": "2026-12-02T23:01:42+0100",
+      "id": "trouw.nl/2026-12-02/23-31",
+      "timestamp": "2026-12-02T23:31:46+0100",
       "date": "2026-12-02",
-      "hour": "23-01",
-      "path": "/snapshots/trouw.nl/2026-12-02/23-01/"
+      "hour": "23-31",
+      "path": "/snapshots/trouw.nl/2026-12-02/23-31/"
     }
   ]
 }
