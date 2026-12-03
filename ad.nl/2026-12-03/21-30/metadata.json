@@ -1,0 +1,16 @@
+{
+  "id": "ad.nl/2026-12-03/21-30",
+  "domain": "ad.nl",
+  "url": "https://www.ad.nl",
+  "timestamp": "2026-12-03T21:30:51+0100",
+  "date": "2026-12-03",
+  "hour": "21-30",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 210752,
+    "html": 676324
+  }
+}
