@@ -1,0 +1,16 @@
+{
+  "id": "demorgen.be/2026-12-04/15-00",
+  "domain": "demorgen.be",
+  "url": "https://www.demorgen.be",
+  "timestamp": "2026-12-04T15:00:46+0100",
+  "date": "2026-12-04",
+  "hour": "15-00",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 256486,
+    "html": 391219
+  }
+}
