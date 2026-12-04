@@ -2,11 +2,11 @@
   "domain": "vrtnws.be",
   "snapshots": [
     {
-      "id": "vrtnws.be/2026-12-04/19-30",
-      "timestamp": "2026-12-04T19:30:44+0100",
+      "id": "vrtnws.be/2026-12-04/20-00",
+      "timestamp": "2026-12-04T20:00:42+0100",
       "date": "2026-12-04",
-      "hour": "19-30",
-      "path": "/snapshots/vrtnws.be/2026-12-04/19-30/"
+      "hour": "20-00",
+      "path": "/snapshots/vrtnws.be/2026-12-04/20-00/"
     }
   ]
 }
