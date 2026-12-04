@@ -2,11 +2,11 @@
   "domain": "pzc.nl",
   "snapshots": [
     {
-      "id": "pzc.nl/2026-12-04/20-31",
-      "timestamp": "2026-12-04T20:31:21+0100",
+      "id": "pzc.nl/2026-12-04/21-00",
+      "timestamp": "2026-12-04T21:00:48+0100",
       "date": "2026-12-04",
-      "hour": "20-31",
-      "path": "/snapshots/pzc.nl/2026-12-04/20-31/"
+      "hour": "21-00",
+      "path": "/snapshots/pzc.nl/2026-12-04/21-00/"
     }
   ]
 }
