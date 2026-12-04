@@ -2,11 +2,11 @@
   "domain": "nrc.nl",
   "snapshots": [
     {
-      "id": "nrc.nl/2026-12-04/11-30",
-      "timestamp": "2026-12-04T11:30:51+0100",
+      "id": "nrc.nl/2026-12-04/12-00",
+      "timestamp": "2026-12-04T12:00:43+0100",
       "date": "2026-12-04",
-      "hour": "11-30",
-      "path": "/snapshots/nrc.nl/2026-12-04/11-30/"
+      "hour": "12-00",
+      "path": "/snapshots/nrc.nl/2026-12-04/12-00/"
     }
   ]
 }
