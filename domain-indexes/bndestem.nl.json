@@ -2,11 +2,11 @@
   "domain": "bndestem.nl",
   "snapshots": [
     {
-      "id": "bndestem.nl/2026-12-06/23-01",
-      "timestamp": "2026-12-06T23:01:18+0100",
+      "id": "bndestem.nl/2026-12-06/23-33",
+      "timestamp": "2026-12-06T23:33:01+0100",
       "date": "2026-12-06",
-      "hour": "23-01",
-      "path": "/snapshots/bndestem.nl/2026-12-06/23-01/"
+      "hour": "23-33",
+      "path": "/snapshots/bndestem.nl/2026-12-06/23-33/"
     }
   ]
 }
