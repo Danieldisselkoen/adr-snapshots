@@ -2,11 +2,11 @@
   "domain": "humo.be",
   "snapshots": [
     {
-      "id": "humo.be/2026-12-08/15-30",
-      "timestamp": "2026-12-08T15:30:58+0100",
+      "id": "humo.be/2026-12-08/16-01",
+      "timestamp": "2026-12-08T16:01:34+0100",
       "date": "2026-12-08",
-      "hour": "15-30",
-      "path": "/snapshots/humo.be/2026-12-08/15-30/"
+      "hour": "16-01",
+      "path": "/snapshots/humo.be/2026-12-08/16-01/"
     }
   ]
 }
