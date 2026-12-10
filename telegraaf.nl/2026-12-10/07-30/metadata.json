@@ -1,0 +1,16 @@
+{
+  "id": "telegraaf.nl/2026-12-10/07-30",
+  "domain": "telegraaf.nl",
+  "url": "https://www.telegraaf.nl",
+  "timestamp": "2026-12-10T07:30:45+0100",
+  "date": "2026-12-10",
+  "hour": "07-30",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 260592,
+    "html": 643871
+  }
+}
