@@ -2,11 +2,11 @@
   "domain": "telegraaf.nl",
   "snapshots": [
     {
-      "id": "telegraaf.nl/2026-12-11/09-30",
-      "timestamp": "2026-12-11T09:30:47+0100",
+      "id": "telegraaf.nl/2026-12-11/10-00",
+      "timestamp": "2026-12-11T10:00:57+0100",
       "date": "2026-12-11",
-      "hour": "09-30",
-      "path": "/snapshots/telegraaf.nl/2026-12-11/09-30/"
+      "hour": "10-00",
+      "path": "/snapshots/telegraaf.nl/2026-12-11/10-00/"
     }
   ]
 }
