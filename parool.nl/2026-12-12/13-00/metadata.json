@@ -1,0 +1,16 @@
+{
+  "id": "parool.nl/2026-12-12/13-00",
+  "domain": "parool.nl",
+  "url": "https://www.parool.nl",
+  "timestamp": "2026-12-12T13:00:52+0100",
+  "date": "2026-12-12",
+  "hour": "13-00",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 238380,
+    "html": 452783
+  }
+}
