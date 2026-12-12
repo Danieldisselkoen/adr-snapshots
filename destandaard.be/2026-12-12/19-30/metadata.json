@@ -1,0 +1,16 @@
+{
+  "id": "destandaard.be/2026-12-12/19-30",
+  "domain": "destandaard.be",
+  "url": "https://www.destandaard.be",
+  "timestamp": "2026-12-12T19:30:52+0100",
+  "date": "2026-12-12",
+  "hour": "19-30",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 206884,
+    "html": 781504
+  }
+}
