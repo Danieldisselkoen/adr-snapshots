@@ -1,0 +1,16 @@
+{
+  "id": "nieuwsblad.be/2026-12-13/07-30",
+  "domain": "nieuwsblad.be",
+  "url": "https://www.nieuwsblad.be",
+  "timestamp": "2026-12-13T07:30:56+0100",
+  "date": "2026-12-13",
+  "hour": "07-30",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 203576,
+    "html": 835497
+  }
+}
