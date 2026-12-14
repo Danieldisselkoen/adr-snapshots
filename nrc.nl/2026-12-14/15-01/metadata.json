@@ -1,0 +1,16 @@
+{
+  "id": "nrc.nl/2026-12-14/15-01",
+  "domain": "nrc.nl",
+  "url": "https://www.nrc.nl",
+  "timestamp": "2026-12-14T15:01:00+0100",
+  "date": "2026-12-14",
+  "hour": "15-01",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 225034,
+    "html": 562098
+  }
+}
