@@ -1,0 +1,16 @@
+{
+  "id": "trouw.nl/2026-12-19/22-01",
+  "domain": "trouw.nl",
+  "url": "https://www.trouw.nl",
+  "timestamp": "2026-12-19T22:01:10+0100",
+  "date": "2026-12-19",
+  "hour": "22-01",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 256510,
+    "html": 432106
+  }
+}
