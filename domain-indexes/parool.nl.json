@@ -2,11 +2,11 @@
   "domain": "parool.nl",
   "snapshots": [
     {
-      "id": "parool.nl/2026-12-22/07-31",
-      "timestamp": "2026-12-22T07:31:13+0100",
+      "id": "parool.nl/2026-12-22/08-01",
+      "timestamp": "2026-12-22T08:01:09+0100",
       "date": "2026-12-22",
-      "hour": "07-31",
-      "path": "/snapshots/parool.nl/2026-12-22/07-31/"
+      "hour": "08-01",
+      "path": "/snapshots/parool.nl/2026-12-22/08-01/"
     }
   ]
 }
