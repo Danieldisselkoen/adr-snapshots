@@ -1,0 +1,16 @@
+{
+  "id": "demorgen.be/2027-01-01/08-31",
+  "domain": "demorgen.be",
+  "url": "https://www.demorgen.be",
+  "timestamp": "2027-01-01T08:31:04+0100",
+  "date": "2027-01-01",
+  "hour": "08-31",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 197602,
+    "html": 396558
+  }
+}
