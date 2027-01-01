@@ -1,0 +1,16 @@
+{
+  "id": "ed.nl/2027-01-01/07-01",
+  "domain": "ed.nl",
+  "url": "https://www.ed.nl",
+  "timestamp": "2027-01-01T07:01:14+0100",
+  "date": "2027-01-01",
+  "hour": "07-01",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 233798,
+    "html": 620822
+  }
+}
