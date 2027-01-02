@@ -1,0 +1,16 @@
+{
+  "id": "nos.nl/2027-01-02/07-01",
+  "domain": "nos.nl",
+  "url": "https://www.nos.nl",
+  "timestamp": "2027-01-02T07:01:33+0100",
+  "date": "2027-01-02",
+  "hour": "07-01",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 158898,
+    "html": 454380
+  }
+}
