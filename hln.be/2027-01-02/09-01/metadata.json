@@ -1,0 +1,16 @@
+{
+  "id": "hln.be/2027-01-02/09-01",
+  "domain": "hln.be",
+  "url": "https://www.hln.be",
+  "timestamp": "2027-01-02T09:01:03+0100",
+  "date": "2027-01-02",
+  "hour": "09-01",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 191496,
+    "html": 839225
+  }
+}
