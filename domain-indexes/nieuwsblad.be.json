@@ -2,11 +2,11 @@
   "domain": "nieuwsblad.be",
   "snapshots": [
     {
-      "id": "nieuwsblad.be/2027-01-02/09-01",
-      "timestamp": "2027-01-02T09:01:03+0100",
+      "id": "nieuwsblad.be/2027-01-02/09-31",
+      "timestamp": "2027-01-02T09:31:10+0100",
       "date": "2027-01-02",
-      "hour": "09-01",
-      "path": "/snapshots/nieuwsblad.be/2027-01-02/09-01/"
+      "hour": "09-31",
+      "path": "/snapshots/nieuwsblad.be/2027-01-02/09-31/"
     }
   ]
 }
