@@ -1,0 +1,16 @@
+{
+  "id": "nu.nl/2027-01-02/05-01",
+  "domain": "nu.nl",
+  "url": "https://www.nu.nl",
+  "timestamp": "2027-01-02T05:01:10+0100",
+  "date": "2027-01-02",
+  "hour": "05-01",
+  "viewport": {
+    "width": 390,
+    "height": 1280
+  },
+  "fileSize": {
+    "screenshot": 166420,
+    "html": 358408
+  }
+}
